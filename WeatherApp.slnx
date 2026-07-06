@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WeatherApp.DataContext/WeatherApp.DataContext.csproj" />
+  <Project Path="WeatherApp/WeatherApp.csproj" />
+</Solution>
